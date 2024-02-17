@@ -48,6 +48,7 @@ The endpoint for this operation is:
 
 `{{baseUrl}}/v1/balance`
 
+#### Responses
 Responses will return standard codes.
 
 Response code `200: OK`
@@ -75,3 +76,18 @@ Response code `200: OK`
     `]`
 `}`
 
+#### Parameters
+
+Parameter1:
+
+This is when you should use it;
+
+This is the type of the parameter (Int, String, etc);
+
+This is an optional/mandatory parameter;
+
+This parameter has/does not have prefixed values;
+
+This is an example of the use of this parameter;
+
+Etc
