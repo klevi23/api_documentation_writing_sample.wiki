@@ -31,6 +31,8 @@ Note that Stripe API supports various types of authentication, like Bearer:
 ## Requests and responses of the Stripe API
 
 Explain the requests that the developer may use and what he can expect as responses.
+200: OK
+400: Bad Request
 
 ## Functionality
 Explain to the developer what he can do with the Stripe API:
