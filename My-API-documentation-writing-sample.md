@@ -1,0 +1,31 @@
+This is Kfir's API technical writing portfolio. 
+
+
+
+# Sample Stripe API document
+
+## Introduction to the Stripe API
+What is Stripe; What is this API all about; Use this API for X purpose, i.e. financial services of online store; 
+
+## How to connect to the Stripe API
+To connect to the Stripe API, you need to use the https://api.stripe.com base url.
+You also need to register for an account on stripe.com, to be able to get full access. 
+
+## How to authenticate to the Stripe API
+Go to the Stripe website. 
+Search for "API Keys."
+Go to Developers > API Keys.
+Copy the hidden secret key.
+Note that Stripe API supports various types of authentication, like Bearer:
+"Authentication: Bearer sk_test_51OeymSI4kExMG4nltVyfmFoNoX0sM8x6EoFHUWiVOKNGW4nrQgWpgEsmuHP2OjqEQAOyifV8nkkbF8fIiA2jqV5Y00p66DUJs0"
+
+## Requests and responses of the Stripe API
+Explain the requests that the developer may use
+and what he can expect as responses.
+
+## Functionality
+Explain to the developer what he can do with the Stripe API:
+As a developer you can use the Stripe API to:
+ - Check balance of a credit card
+
+
