@@ -27,5 +27,6 @@ and what he can expect as responses.
 Explain to the developer what he can do with the Stripe API:
 As a developer you can use the Stripe API to:
  - Check balance of a credit card
+ - etc
 
 
