@@ -47,3 +47,31 @@ A `GET` operation is possible only for this request!
 The endpoint for this operation is:
 
 `{{baseUrl}}/v1/balance`
+
+Responses will return standard codes.
+
+Response code `200: OK`
+
+{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}
+
