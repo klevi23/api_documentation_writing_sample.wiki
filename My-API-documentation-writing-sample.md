@@ -94,7 +94,9 @@ This is an example of the use of this parameter;
 
 etc
 
-Response:
+**Response**
+
+Response code `400: Bad Request`
 
 `{`
     `"error": {`
