@@ -93,3 +93,16 @@ This parameter has/does not have prefixed values;
 This is an example of the use of this parameter;
 
 etc
+
+Response:
+
+`{`
+    `"error": {`
+        `"code": "parameter_unknown",`
+        `"doc_url": "https://stripe.com/docs/error-codes/parameter-unknown",`
+        `"message": "Received unknown parameter: hahaha",`
+        `"param": "hahaha",`
+        `"request_log_url": "https://dashboard.stripe.com/test/logs/req_KgXeaZp4oefYbl?t=1708168678",`
+        `"type": "invalid_request_error"`
+    `}`
+`}`
