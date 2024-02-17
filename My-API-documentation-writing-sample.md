@@ -40,9 +40,9 @@ As a developer you can use the Stripe API to:
  - Check balance of a credit card
 
 ### Balance
-You an use the balance request to find out what the available expense amount on a particular credit card is. 
+You can use the balance request to find out what the available expense amount on a particular credit card is. 
 
-A GET operation is possible only for this request!
+A `GET` operation is possible only for this request!
 
 The endpoint for this operation is:
 
