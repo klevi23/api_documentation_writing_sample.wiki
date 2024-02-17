@@ -78,7 +78,7 @@ Response code `200: OK`
 
 #### Parameters
 
-Parameter1:
+`Parameter1`:
 
 This is when you should use it;
 
@@ -90,4 +90,4 @@ This parameter has/does not have prefixed values;
 
 This is an example of the use of this parameter;
 
-Etc
+etc
